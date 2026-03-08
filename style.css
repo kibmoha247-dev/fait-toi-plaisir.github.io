@@ -1,0 +1,77 @@
+:root {
+    --primary: #2d3436;
+    --accent: #6c5ce7;
+    --bg: #ffffff;
+    --text: #2d3436;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.8;
+    color: var(--text);
+    background-color: var(--bg);
+    margin: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background: #f8f9fa;
+    border-bottom: 2px solid #eee;
+    padding: 1rem 0;
+}
+
+nav ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: bold;
+    padding: 10px;
+}
+
+nav a:focus, .btn-primary:focus {
+    outline: 4px solid var(--accent);
+    outline-offset: 2px;
+}
+
+#hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 100%);
+    color: white;
+}
+
+.btn-primary {
+    background: white;
+    color: var(--accent);
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 0;
+    background: var(--accent);
+    color: white;
+    padding: 10px;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
